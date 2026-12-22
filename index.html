@@ -1,3 +1,4 @@
+html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -12,170 +13,245 @@
 
     <link rel="stylesheet" href="styles.css">
 </head>
-    <body>
-        
-        <!-- nav section -->
+<body>
 
-        <nav>
-            <div class="wrap">
-                <a href="#top" class="brand">Ama<span>.</span></a>
-                <div class="navlinks">
-                    <a href="#about">About</a>
-                    <a href="#work">Work</a>
-                    <a href="#skills">Skills</a>
-                    <a href="#contact">Contact</a>
-                </div>
+    <!-- nav section -->
+
+    <nav>
+        <div class="wrap">
+            <a href="#top" class="brand">Ama<span>.</span></a>
+            <div class="navlinks">
+                <a href="#about">About</a>
+                <a href="#work">Work</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
             </div>
-        </nav>
+        </div>
+    </nav>
 
-        <!-- hero section -->
+    <!-- hero section -->
 
-        <header class="hero">
-            <div class="wrap">
-                <div class="eyebrow">Frontend Developer · Lagos, Nigeria</div>
-                <h1 class="name"><span class="gate">Ama</span></h1>
-                <div class="full-name">Amalachukwu Grace Udekwe — B.Sc Computer Science, University of Nigeria, Nsukka</div>
+    <header class="hero" id="top">
+        <div class="wrap">
+            <div class="eyebrow">Frontend Developer · Lagos, Nigeria</div>
+            <h1 class="name"><span class="gate">Ama</span></h1>
+            <div class="full-name">Amalachukwu Grace Udekwe — B.Sc. Computer Science, University of Nigeria, Nsukka</div>
 
-                <div class="tagline">
-                    <span class="prompt">$</span> <span id="typed"></span><span class="cursor"></span>
-                </div>
-
-                <div class="hero-cta">
-                    <a href="#work" class="btn btn-solid">View my work</a>
-                    <a href="#contact" class="btn btn-outline">Get in touch</a>
-                </div>
+            <div class="tagline">
+                <span class="prompt">$</span> <span id="typed"></span><span class="cursor"></span>
             </div>
-            <!-- <div class="scroll-hint"><span class="ln"></span> scroll</div> -->
-        </header>
 
-        <!-- about section -->
-
-        <section id="about">
-            <div class="wrap">
-                <div class="section-head">
-                    <span class="section-num">01</span>
-                    <h2 class="section-title">About</h2>
-                </div>
-                <div class="about-grid">
-                    <div class="about-text">
-                        <p>I'm a 300-level Computer Science student building toward a career as a full-stack developer. Right now I'm building with React — components, hooks, and state — on top of solid HTML, CSS and JavaScript fundamentals, with Node/Express on the horizon.</p>
-                        <p>I completed an internship at TrueMinds Innovation, where I worked in a team building real product features from the ground up, and served as team lead in the final stage of the program.</p>
-                        <p>I'm currently completing my SIWES placement at ipNX Nigeria, and I care about writing interfaces that hold up on a small screen first — most of my work starts mobile and scales up, not the other way around.</p>
-                    </div>
-                    <div class="stat-list">
-                        <div class="stat-item"><span class="stat-label">Institution</span><span class="stat-value">Univ. of Nigeria, Nsukka</span></div>
-                        <div class="stat-item"><span class="stat-label">Status</span><span class="stat-value">SIWES Trainee @ ipNX, Nigeria</span></div>
-                        <div class="stat-item"><span class="stat-label">Focus</span><span class="stat-value">HTML · CSS · JavaScript · React</span></div>
-                        <div class="stat-item"><span class="stat-label">Learning next</span><span class="stat-value">Node/Express → Databases</span></div>
-                        <div class="stat-item"><span class="stat-label">Goal</span><span class="stat-value">Full-Stack Developer</span></div>
-                    </div>
-                </div>
+            <div class="hero-cta">
+                <a href="#work" class="btn btn-solid">View my work</a>
+                <a href="#contact" class="btn btn-outline">Get in touch</a>
             </div>
-        </section>
+        </div>
+    </header>
 
-        <!-- work section -->
+    <!-- about section -->
 
-        <section id="work">
-            <div class="wrap">
-                <div class="section-head">
-                    <span class="section-num">02</span>
-                    <h2 class="section-title">Selected work</h2>
+    <section id="about">
+        <div class="wrap">
+            <div class="section-head">
+                <span class="section-num">01</span>
+                <h2 class="section-title">About</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>I'm a Computer Science student and frontend developer who enjoys turning ideas into interactive digital experiences. I build with HTML, CSS, JavaScript and React, and I'm currently expanding my experience with TypeScript and modern frontend tools.</p>
+
+                    <p>I completed an internship at TrueMinds Innovations, where I collaborated with a development team to build product features and later served as the frontend team lead. I'm also gaining industry experience through my SIWES placement at ipNX Nigeria.</p>
+
+                    <p>I enjoy understanding how products work beyond their interfaces — from component architecture and state management to the decisions that shape the user experience. I'm particularly interested in building useful, responsive products and growing as a software engineer.</p>
                 </div>
 
-                <div class="project">
-                    <div>
-                        <div class="project-index">01 / Food delivery</div>
-                        <div class="project-name">Chuks Kitchen</div>
-                        <div class="project-role">Solo project</div>
+                <div class="stat-list">
+                    <div class="stat-item">
+                        <span class="stat-label">Institution</span>
+                        <span class="stat-value">University of Nigeria, Nsukka</span>
                     </div>
-                    <div>
-                        <p class="project-desc">A food delivery web app built mobile-first from the ground up — layout, breakpoints and interaction states designed for small screens first, then scaled up using CSS media queries for larger viewports.</p>
-                        <div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">Media Queries</span><span class="tag">Mobile-first</span></div>
-                        <div class="project-links">
-                            <a href="https://home-chuks-kitchen.netlify.app/" target="_blank" rel="noopener">Live site →</a>
-                            <a href="https://github.com/Grace406/chuks-kitchen.git" target="_blank" rel="noopener">Source →</a>
-                        </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Experience</span>
+                        <span class="stat-value">TrueMinds Innovations · ipNX</span>
                     </div>
-                    
-                </div>
-
-                <div class="project">
-                    <div>
-                        <div class="project-index">02 / Productivity</div>
-                        <div class="project-name">My To-Do List</div>
-                        <div class="project-role">Solo project</div>
+                    <div class="stat-item">
+                        <span class="stat-label">Focus</span>
+                        <span class="stat-value">React · JavaScript · TypeScript</span>
                     </div>
-                    <div>
-                        <p class="project-desc">A to-do list app with real-time task management — add items by typing and pressing Enter, and mark tasks complete with a click. Built to practice DOM manipulation and event handling in vanilla JavaScript.</p>
-                        <p class="project-note">Currently being rebuilt in React to practice component-based architecture and state management.</p>
-                        <div class="tags"><span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">DOM Manipulation</span></div>
-                        <div class="project-links">
-                            <a href="https://my-mini-todo-web.netlify.app/" target="_blank" rel="noopener">Live site →</a>
-                            <a href="https://github.com/Grace406/my-to-do-list-web-app.git" target="_blank" rel="noopener">Source →</a>
-                        </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Tools</span>
+                        <span class="stat-value">Tailwind CSS · Vite · Git</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">Direction</span>
+                        <span class="stat-value">Frontend Engineering</span>
                     </div>
                 </div>
             </div>
-        </section>
+        </div>
+    </section>
 
-        <!-- skills section -->
+    <!-- work section -->
 
-        <section id="skills">
-            <div class="wrap">
-                <div class="section-head">
-                    <span class="section-num">03</span>
-                    <h2 class="section-title">Skills</h2>
+    <section id="work">
+        <div class="wrap">
+            <div class="section-head">
+                <span class="section-num">02</span>
+                <h2 class="section-title">Selected work</h2>
+            </div>
+
+            <!-- AutoDiscover -->
+
+            <div class="project">
+                <div>
+                    <div class="project-index">01 / Automotive</div>
+                    <div class="project-name">AutoDiscover</div>
+                    <div class="project-role">Solo project</div>
                 </div>
-                <div class="skills-grid">
-                        
-                    <div class="skill-group">
-                        <h3>Core</h3>
-                        <ul>
-                            <li>HTML5</li>
-                            <li>CSS3 / Responsive Design</li>
-                            <li>JavaScript (ES6+)</li>
-                            <li>DOM Manipulation</li>
-                            <li>Building with React</li>
-                        </ul>
+
+                <div>
+                    <p class="project-desc">A vehicle discovery and comparison platform that helps users explore vehicles, narrow their search and compare specifications side by side. Features include vehicle search, filtering, sorting, individual vehicle detail pages and a comparison experience.</p>
+
+                    <div class="tags">
+                        <span class="tag">React</span>
+                        <span class="tag">TypeScript</span>
+                        <span class="tag">Tailwind CSS</span>
+                        <span class="tag">Vite</span>
+                        <span class="tag">React Router</span>
                     </div>
-                    <div class="skill-group">
-                        <h3>Learning</h3>
-                        <ul>
-                            <li>Node.js / Express</li>
-                            <li>Databases</li>
-                        </ul>
-                    </div>
-                    <div class="skill-group">
-                        <h3>Tools & practice</h3>
-                        <ul>
-                            <li>Git & GitHub</li>
-                            <li>Mobile-first workflow</li>
-                            <li>Team collaboration</li>
-                        </ul>
+
+                    <div class="project-links">
+                        <a href="PASTE_YOUR_VERCEL_URL_HERE" target="_blank" rel="noopener">Live site →</a>
+                        <a href="https://github.com/Grace406/auto-discovery" target="_blank" rel="noopener">Source →</a>
                     </div>
                 </div>
             </div>
-        </section>
 
-        <!-- contact section -->
+            <!-- Chuks Kitchen -->
 
-        <section id="contact">
-            <div class="wrap">
-                <div class="section-head">
-                    <span class="section-num">04</span>
-                    <h2 class="section-title">Contact</h2>
+            <div class="project">
+                <div>
+                    <div class="project-index">02 / Food delivery</div>
+                    <div class="project-name">Chuks Kitchen</div>
+                    <div class="project-role">Solo project</div>
                 </div>
-                <p class="contact-title">Open to internship & junior developer roles — <a href="mailto:shecodes06@gmail.com">let's talk</a>.</p>
-                <div class="contact-links">
-                    <a href="mailto:shecodes06@gmail.com">Email</a>
-                    <a href="https://github.com/Grace406" target="_blank" rel="noopener">GitHub</a>
-                    <a href="https://www.linkedin.com/in/amalachukwu-udekwe-68a17a348?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener">LinkedIn</a>
+
+                <div>
+                    <p class="project-desc">A food delivery web application built from the ground up, with a focus on responsive layouts and user interactions. The project began with HTML and CSS and is being rebuilt with React to explore component-based architecture and create a more maintainable application.</p>
+
+                    <div class="tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">React</span>
+                        <span class="tag">Responsive Design</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://home-chuks-kitchen.netlify.app/" target="_blank" rel="noopener">Live site →</a>
+                        <a href="https://github.com/Grace406/chuks-kitchen" target="_blank" rel="noopener">Source →</a>
+                    </div>
                 </div>
             </div>
-        </section>
 
-        <footer>© <span id="year"></span> Ama — Amalachukwu Grace Udekwe · Built solo with HTML, CSS & JavaScript</footer>
+            <!-- To-Do List -->
 
-        <script src="main.js"></script>
-    </body>
+            <div class="project">
+                <div>
+                    <div class="project-index">03 / Productivity</div>
+                    <div class="project-name">My To-Do List</div>
+                    <div class="project-role">Solo project</div>
+                </div>
+
+                <div>
+                    <p class="project-desc">A to-do list application with interactive task management. Users can add tasks, mark them as complete and manage their lists. Built to practise JavaScript DOM manipulation and event handling.</p>
+
+                    <div class="tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">DOM Manipulation</span>
+                    </div>
+
+                    <div class="project-links">
+                        <a href="https://my-mini-todo-web.netlify.app/" target="_blank" rel="noopener">Live site →</a>
+                        <a href="https://github.com/Grace406/my-to-do-list-web-app" target="_blank" rel="noopener">Source →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- skills section -->
+
+    <section id="skills">
+        <div class="wrap">
+            <div class="section-head">
+                <span class="section-num">03</span>
+                <h2 class="section-title">Skills</h2>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-group">
+                    <h3>Frontend</h3>
+                    <ul>
+                        <li>HTML5</li>
+                        <li>CSS3 / Responsive Design</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>React</li>
+                        <li>TypeScript</li>
+                        <li>Tailwind CSS</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Tools & technologies</h3>
+                    <ul>
+                        <li>Vite</li>
+                        <li>React Router</li>
+                        <li>Git & GitHub</li>
+                        <li>DOM Manipulation</li>
+                        <li>Component-based Development</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Professional</h3>
+                    <ul>
+                        <li>Team Collaboration</li>
+                        <li>Frontend Team Leadership</li>
+                        <li>Problem Solving</li>
+                        <li>Responsive Development</li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- contact section -->
+
+    <section id="contact">
+        <div class="wrap">
+            <div class="section-head">
+                <span class="section-num">04</span>
+                <h2 class="section-title">Contact</h2>
+            </div>
+
+            <p class="contact-title">Interested in building something together? <a href="mailto:shecodes06@gmail.com">Let's talk</a>.</p>
+
+            <div class="contact-links">
+                <a href="mailto:shecodes06@gmail.com">Email</a>
+                <a href="https://github.com/Grace406" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://www.linkedin.com/in/amalachukwu-udekwe-68a17a348" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>© <span id="year"></span> Ama — Amalachukwu Grace Udekwe · Built solo with HTML, CSS & JavaScript</footer>
+
+    <script src="main.js"></script>
+</body>
 </html>
